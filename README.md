@@ -6,16 +6,16 @@ versione più recente e il suo SHA-256, prima di installarla.
 
 | | |
 |---|---|
-| **Ultima versione** | 3.3.1 |
-| **File** | [install_atom_boost_3.3.1.exe](https://github.com/Tomassinidigital/atom_boost_pc_suite_update/raw/HEAD/install_atom_boost_3.3.1.exe) |
+| **Ultima versione** | 3.3.2 |
+| **File** | [install_atom_boost_3.3.2.exe](https://github.com/Tomassinidigital/atom_boost_pc_suite_update/raw/HEAD/install_atom_boost_3.3.2.exe) |
 | **Aggiornato il** | 2026-12-13 |
-| **SHA-256** | `327745BEF89915FD07DE5DF9B064A804643BD3FCE3A84538B7D4A3AE4144D269` |
+| **SHA-256** | `73FD6F3810AD7C540D99F3B091B59EC88C05B94F349DE2A37E194CDBAFB29E22` |
 
 Per aggiornare una versione già installata basta avviare il nuovo file (o usare «Verifica aggiornamenti» nel programma):
 backup, valori originali e impostazioni di ogni utente restano come sono. Per controllare il file scaricato:
-`(Get-FileHash .\install_atom_boost_3.3.1.exe -Algorithm SHA256).Hash` deve dare lo SHA-256 qui sopra.
+`(Get-FileHash .\install_atom_boost_3.3.2.exe -Algorithm SHA256).Hash` deve dare lo SHA-256 qui sopra.
 
-<!-- atom-update: version=3.3.1 file=install_atom_boost_3.3.1.exe sha256=327745BEF89915FD07DE5DF9B064A804643BD3FCE3A84538B7D4A3AE4144D269 -->
+<!-- atom-update: version=3.3.2 file=install_atom_boost_3.3.2.exe sha256=73FD6F3810AD7C540D99F3B091B59EC88C05B94F349DE2A37E194CDBAFB29E22 -->
 
 ---
 
