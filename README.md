@@ -1,21 +1,21 @@
 # Repo di verifica degli aggiornamenti
 
 Questo repository contiene **solo l'installatore** dell'ultima versione di Atom Boost PC e questo README. Non c'è codice:
-si aggiorna in automatico a ogni nuova versione. Il pulsante **Verifica aggiornamenti** del programma legge da qui la
+si aggiorna in automatico a ogni nuova versione. Il programma (all'avvio e con il pulsante **Verifica aggiornamenti**) legge da qui la
 versione più recente e il suo SHA-256, prima di installarla.
 
 | | |
 |---|---|
-| **Ultima versione** | 3.2.0 |
-| **File** | [install_atom_boost_3.2.0.exe](https://github.com/Tomassinidigital/atom_boost_pc_suite_update/raw/HEAD/install_atom_boost_3.2.0.exe) |
+| **Ultima versione** | 3.3.1 |
+| **File** | [install_atom_boost_3.3.1.exe](https://github.com/Tomassinidigital/atom_boost_pc_suite_update/raw/HEAD/install_atom_boost_3.3.1.exe) |
 | **Aggiornato il** | 2026-12-13 |
-| **SHA-256** | `1B6E764F9D683E504997A76A7D4539E5E49A4BC814A2AA8368B463A494056B9E` |
+| **SHA-256** | `327745BEF89915FD07DE5DF9B064A804643BD3FCE3A84538B7D4A3AE4144D269` |
 
 Per aggiornare una versione già installata basta avviare il nuovo file (o usare «Verifica aggiornamenti» nel programma):
 backup, valori originali e impostazioni di ogni utente restano come sono. Per controllare il file scaricato:
-`(Get-FileHash .\install_atom_boost_3.2.0.exe -Algorithm SHA256).Hash` deve dare lo SHA-256 qui sopra.
+`(Get-FileHash .\install_atom_boost_3.3.1.exe -Algorithm SHA256).Hash` deve dare lo SHA-256 qui sopra.
 
-<!-- atom-update: version=3.2.0 file=install_atom_boost_3.2.0.exe sha256=1B6E764F9D683E504997A76A7D4539E5E49A4BC814A2AA8368B463A494056B9E -->
+<!-- atom-update: version=3.3.1 file=install_atom_boost_3.3.1.exe sha256=327745BEF89915FD07DE5DF9B064A804643BD3FCE3A84538B7D4A3AE4144D269 -->
 
 ---
 
